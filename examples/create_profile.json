@@ -1,0 +1,12 @@
+{
+  "name": "Demo Student",
+  "institution": "VIT Vellore",
+  "degree": "B.Tech",
+  "branch": "Computer Science and Engineering",
+  "year": 2,
+  "team_size": 2,
+  "interests": ["Artificial Intelligence", "Machine Learning", "Web Development"],
+  "skills": ["Python", "React", "FastAPI"],
+  "preferred_mode": "any",
+  "preferred_location": "India"
+}
