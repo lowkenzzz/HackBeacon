@@ -10,3 +10,12 @@ hackradar.db
 *.sqlite3
 uploads/
 .DS_Store
+
+# Frontend environment files and dependencies
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules/
+**/dist/
+**/.output/
+**/.wrangler/
